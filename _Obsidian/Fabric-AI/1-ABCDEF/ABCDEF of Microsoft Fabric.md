@@ -1,0 +1,1 @@
+To easily classify the different areas of Microsoft Fabric
